@@ -11,7 +11,7 @@ export const navItems: NavItem[] = [
 export const skills: SkillType[] = [
     {
         title: "Programming Languages",
-        items: ["JavaScript", "TypeScript", "C#", "C", "Python"],
+        items: ["JavaScript", "TypeScript", "C#", "C"],
     },
     {
         title: "Frontend",
@@ -28,8 +28,6 @@ export const skills: SkillType[] = [
         title: "Backend & Architecture",
         items: [
             "ASP.NET Core",
-            "Nestjs",
-            "Node.js + Express",
             "EF Core",
             "Clean Architecture",
             "RESTful API Design",
@@ -52,7 +50,6 @@ export const skills: SkillType[] = [
             "Git & GitHub / GitLab",
             "Visual Studio / VS Code",
             "DBeaver / phpMyAdmin",
-            "Jenkins",
             "ClickUp"
         ],
     },
@@ -75,9 +72,9 @@ export const projects: ProjectType[] = [
     },
     {
         title: "Rycloon",
-        description: "A live social media platform designed specifically for gamers with tailored features. I work on the project as a full-stack developer, currently focusing primarily on the backend infrastructure.",
+        description: "A live social media platform designed specifically for gamers with tailored features. I started on the project as a Full-Stack Developer before transitioning to Lead Backend Developer, where I oversaw the backend architecture and core systems.",
         siteUrl: "https://rycloon.com",
-        technologies: ["ASP.NET Core", "C#", "MySQL", "Docker", "React + TypeScript", "Jenkins"]
+        technologies: ["ASP.NET Core", "C#", "MySQL", "PostgreSQL", "Docker", "React + TypeScript", "Jenkins"]
     },
     {
         title: "NexusCore",
@@ -86,10 +83,11 @@ export const projects: ProjectType[] = [
         technologies: ["ASP.NET Core", "C#", "PostgreSQL", "React + TypeScript"]
     },
     {
-        title: "account-system",
-        description: "A self-built account and authentication system developed to deeply understand and master the NestJS framework and modern backend development architectures.",
-        githubUrl: "https://github.com/Yogyerek1/account-system",
-        technologies: ["Nestjs", "TypeScript", "PostgreSQL"]
+        title: "Simon Says Arduino",
+        description: "My first embedded project: an Arduino-based implementation of the classic Simon Says memory game. Alongside building the circuit, I wrote C-style code while taking advantage of C++ features.",
+        siteUrl: "https://wokwi.com/projects/477301614359925761",
+        githubUrl: "https://github.com/Yogyerek1/SimonSays-Arduino",
+        technologies: ["C", "Arduino"]
     }
 ];
 
