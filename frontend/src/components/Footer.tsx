@@ -4,16 +4,16 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-gray-950 border-t-4 border-blue-500 shadow-[0_-5px_15px_rgba(96,165,250,0.3)]">
+    <footer className="bg-[#020611] border-t border-[#93c5fd]/14">
       <div className="max-w-7xl mx-auto px-6 py-10">
         {/* Top Section */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* About */}
           <div>
-            <h3 className="text-xl font-bold text-blue-400 mb-4 drop-shadow-[0_0_8px_rgba(96,165,250,0.6)]">
+            <h3 className="text-xl font-bold text-blue-50 mb-4">
               About
             </h3>
-            <p className="text-gray-400 text-sm leading-relaxed">
+            <p className="text-[#6e84a3] text-sm leading-relaxed">
               Full-stack developer passionate about creating elegant solutions
               and building modern web applications.
             </p>
@@ -21,7 +21,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-xl font-bold text-blue-400 mb-4 drop-shadow-[0_0_8px_rgba(96,165,250,0.6)]">
+            <h3 className="text-xl font-bold text-blue-50 mb-4">
               Quick Links
             </h3>
             <ul className="space-y-2">
@@ -31,7 +31,7 @@ export default function Footer() {
                   <li key={item.label}>
                     <a
                       href={item.href}
-                      className="text-gray-400 hover:text-blue-400 transition-colors duration-300 text-sm"
+                      className="text-[#6e84a3] hover:text-[#60a5fa] transition-colors duration-300 text-sm"
                     >
                       {item.label}
                     </a>
@@ -42,7 +42,7 @@ export default function Footer() {
 
           {/* Social */}
           <div>
-            <h3 className="text-xl font-bold text-blue-400 mb-4 drop-shadow-[0_0_8px_rgba(96,165,250,0.6)]">
+            <h3 className="text-xl font-bold text-blue-50 mb-4">
               Connect
             </h3>
             <div className="flex gap-4">
@@ -51,7 +51,7 @@ export default function Footer() {
                 href={SOCIAL_LINKS.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 flex items-center justify-center bg-gray-900 text-blue-400 rounded-full border-2 border-blue-500 hover:bg-blue-500 hover:text-white hover:shadow-[0_0_15px_rgba(96,165,250,0.8)] transition-all duration-300"
+                className="w-10 h-10 flex items-center justify-center bg-[#081630]/70 text-blue-200 rounded-full border border-[#93c5fd]/20 hover:bg-[#2563eb] hover:border-[#2563eb] hover:text-white hover:shadow-[0_0_24px_rgba(59,130,246,0.4)] transition-all duration-300"
               >
                 <svg
                   className="w-5 h-5"
@@ -67,7 +67,7 @@ export default function Footer() {
                 href={SOCIAL_LINKS.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 flex items-center justify-center bg-gray-900 text-blue-400 rounded-full border-2 border-blue-500 hover:bg-blue-500 hover:text-white hover:shadow-[0_0_15px_rgba(96,165,250,0.8)] transition-all duration-300"
+                className="w-10 h-10 flex items-center justify-center bg-[#081630]/70 text-blue-200 rounded-full border border-[#93c5fd]/20 hover:bg-[#2563eb] hover:border-[#2563eb] hover:text-white hover:shadow-[0_0_24px_rgba(59,130,246,0.4)] transition-all duration-300"
               >
                 <svg
                   className="w-5 h-5"
@@ -81,7 +81,7 @@ export default function Footer() {
               {/* Email */}
               <a
                 href={SOCIAL_LINKS.email}
-                className="w-10 h-10 flex items-center justify-center bg-gray-900 text-blue-400 rounded-full border-2 border-blue-500 hover:bg-blue-500 hover:text-white hover:shadow-[0_0_15px_rgba(96,165,250,0.8)] transition-all duration-300"
+                className="w-10 h-10 flex items-center justify-center bg-[#081630]/70 text-blue-200 rounded-full border border-[#93c5fd]/20 hover:bg-[#2563eb] hover:border-[#2563eb] hover:text-white hover:shadow-[0_0_24px_rgba(59,130,246,0.4)] transition-all duration-300"
               >
                 <svg
                   className="w-5 h-5"
@@ -102,14 +102,14 @@ export default function Footer() {
         </div>
 
         {/* Bottom Section */}
-        <div className="border-t border-gray-800 pt-6">
+        <div className="border-t border-[#93c5fd]/10 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-gray-500 text-sm">
+            <p className="text-[#4e6484] text-sm">
               © {currentYear} Milkovics Szebasztián. All rights reserved.
             </p>
-            <p className="text-gray-500 text-sm">
-              Built with <span className="text-blue-400">React</span> +{" "}
-              <span className="text-blue-400">TypeScript</span>
+            <p className="text-[#4e6484] text-sm">
+              Built with <span className="text-[#60a5fa]">React</span> +{" "}
+              <span className="text-[#60a5fa]">TypeScript</span>
             </p>
           </div>
         </div>

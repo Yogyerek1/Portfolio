@@ -38,7 +38,7 @@ export default function NavBar({
     <div
       className={`flex flex-row w-screen h-14 fixed left-0 right-0 z-50 transition-transform duration-300 ${
         isVisible ? "translate-y-0" : "-translate-y-full"
-      } ${backgroundColor || "bg-gray-900/70 backdrop-blur-md"} ${className || ""}`}
+      } ${backgroundColor || "bg-[#030917]/75 backdrop-blur-xl"} ${className || ""}`}
     >
       {/* NavBar */}
       {/* ProfileImg */}
@@ -46,7 +46,7 @@ export default function NavBar({
         <img
           src={profileImg}
           alt="ProfileImg"
-          className="h-10 w-10 rounded-full border-3 border-[#223d6d]"
+          className="h-10 w-10 rounded-full border border-[#60a5fa]/40"
         />
       </div>
 
@@ -61,8 +61,8 @@ export default function NavBar({
               onClick={() => setActiveItem(item.label)}
               className={`px-3 py-2 rounded-md transition-all duration-200 ${
                 activeItem === item.label
-                  ? "text-blue-400 bg-gray-800"
-                  : "text-gray-100 hover:text-blue-400 hover:bg-gray-800"
+                  ? "text-[#60a5fa] bg-[#3b82f6]/18"
+                  : "text-slate-200 hover:text-[#60a5fa] hover:bg-[#3b82f6]/10"
               }`}
             >
               {item.label}
@@ -74,10 +74,10 @@ export default function NavBar({
       <div className="md:hidden ml-auto pr-3 flex items-center">
         <button
           onClick={() => setIsMenuOpen(!isMenuOpen)}
-          className="text-gray-100 hover:text-blue-400 bg-transparent backdrop-blur-md rounded p-1 transition"
+          className="text-slate-200 hover:text-[#60a5fa] bg-transparent backdrop-blur-md rounded p-1 transition"
         >
           <svg
-            className="h-6 w-6 text-blue-400"
+            className="h-6 w-6 text-[#60a5fa]"
             fill="none"
             viewBox="0 0 24 24"
             stroke="currentColor"
@@ -94,7 +94,7 @@ export default function NavBar({
 
       {/* Mobile Menu */}
       <div
-        className={`md:hidden absolute border border-b-blue-700 top-14 left-0 right-0 bg-gray-900/70 backdrop-blur-2xl shadow-lg overflow-hidden transition-all duration-300 ease-in-out ${
+        className={`md:hidden absolute border-b border-[#93c5fd]/15 top-14 left-0 right-0 bg-[#030917]/85 backdrop-blur-2xl shadow-lg overflow-hidden transition-all duration-300 ease-in-out ${
           isMenuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
         }`}
       >
@@ -109,10 +109,10 @@ export default function NavBar({
                   setActiveItem(item.label);
                   setIsMenuOpen(false);
                 }}
-                className={`px-16 py-3 border-b border-[#223d6d] transition-all duration-200 ${
+                className={`px-16 py-3 border-b border-[#93c5fd]/12 transition-all duration-200 ${
                   activeItem === item.label
-                    ? "bg-[#223d6d] text-blue-300"
-                    : "bg-[#16213e] text-gray-100 hover:text-blue-300 hover:bg-[#223d6d]"
+                    ? "bg-[#081630] text-[#60a5fa]"
+                    : "bg-[#030917]/90 text-slate-200 hover:text-[#60a5fa] hover:bg-[#081630]"
                 }`}
               >
                 {item.label}
@@ -120,7 +120,7 @@ export default function NavBar({
             ))}
         </nav>
       </div>
-      <div className="fixed left-0 right-0 top-14 h-[1px] bg-gradient-to-r from-blue-500 via-blue-400 to-blue-700 z-50 pointer-events-none" />
+      <div className="fixed left-0 right-0 top-14 h-[1px] bg-gradient-to-r from-transparent via-[#60a5fa]/50 to-transparent z-50 pointer-events-none" />
     </div>
   );
 }

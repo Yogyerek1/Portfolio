@@ -49,29 +49,29 @@ export default function Contact() {
 
   return (
     <div className="pt-5 pb-10 flex flex-col items-center">
-      <h1 className="text-3xl text-center md:text-4xl lg:text-5xl font-bold text-blue-400 drop-shadow-[0_0_15px_rgba(96,165,250,0.8)] mb-3">
+      <h1 className="text-3xl text-center md:text-4xl lg:text-5xl font-bold text-slate-50 tracking-tight mb-3">
         Contact With Me
       </h1>
 
-      <p className="text-center text-gray-400 text-sm md:text-base mb-6 max-w-xl px-4">
+      <p className="text-center text-[#6e84a3] text-sm md:text-base mb-6 max-w-xl px-4">
         After submitting your message, we'll continue the conversation via
         email.
       </p>
 
       <div className="flex justify-center my-6 w-full">
-        <hr className="w-3/12 border-t-2 border-blue-500 shadow-[0_0_10px_rgba(96,165,250,0.8)]" />
+        <hr className="w-3/12 h-[1px] border-0 bg-gradient-to-r from-transparent via-[#60a5fa]/55 to-transparent" />
       </div>
 
       <div className="w-full max-w-2xl px-6">
         <form
           onSubmit={handleSubmit}
-          className="bg-[#16213e] p-8 rounded-lg border-4 border-[#223d6d] hover:shadow-[0_0_30px_rgba(34,61,109,0.7)] transition-all duration-300"
+          className="bg-[#081630]/56 backdrop-blur-md p-8 rounded-lg border border-[#7da9ff]/15 shadow-[inset_0_1px_0_rgba(191,219,254,0.09)] hover:border-[#60a5fa]/42 hover:shadow-[0_16px_40px_-12px_rgba(2,6,23,0.9),0_0_0_1px_rgba(96,165,250,0.34)] transition-all duration-300"
         >
           {/* Name */}
           <div className="mb-6">
             <label
               htmlFor="name"
-              className="block text-blue-400 font-semibold mb-2 drop-shadow-[0_0_5px_rgba(96,165,250,0.6)]"
+              className="block text-slate-300 font-semibold mb-2"
             >
               Name
             </label>
@@ -81,7 +81,7 @@ export default function Contact() {
               name="name"
               value={formData.name}
               onChange={handleChange}
-              className="w-full px-4 py-3 bg-gray-900 text-gray-300 border-2 border-blue-500 rounded-lg focus:outline-none focus:border-blue-400 focus:shadow-[0_0_10px_rgba(96,165,250,0.5)] transition-all duration-300"
+              className="w-full px-4 py-3 bg-[#030917]/75 text-slate-100 placeholder:text-[#4e6484] border border-[#93c5fd]/20 rounded-lg focus:outline-none focus:border-[#2563eb] focus:shadow-[0_0_0_3px_rgba(59,130,246,0.24)] transition-all duration-300"
               placeholder="Your name"
               required
             />
@@ -91,7 +91,7 @@ export default function Contact() {
           <div className="mb-6">
             <label
               htmlFor="email"
-              className="block text-blue-400 font-semibold mb-2 drop-shadow-[0_0_5px_rgba(96,165,250,0.6)]"
+              className="block text-slate-300 font-semibold mb-2"
             >
               Email
             </label>
@@ -101,7 +101,7 @@ export default function Contact() {
               name="email"
               value={formData.email}
               onChange={handleChange}
-              className="w-full px-4 py-3 bg-gray-900 text-gray-300 border-2 border-blue-500 rounded-lg focus:outline-none focus:border-blue-400 focus:shadow-[0_0_10px_rgba(96,165,250,0.5)] transition-all duration-300"
+              className="w-full px-4 py-3 bg-[#030917]/75 text-slate-100 placeholder:text-[#4e6484] border border-[#93c5fd]/20 rounded-lg focus:outline-none focus:border-[#2563eb] focus:shadow-[0_0_0_3px_rgba(59,130,246,0.24)] transition-all duration-300"
               placeholder="your.email@example.com"
               required
             />
@@ -111,7 +111,7 @@ export default function Contact() {
           <div className="mb-6">
             <label
               htmlFor="message"
-              className="block text-blue-400 font-semibold mb-2 drop-shadow-[0_0_5px_rgba(96,165,250,0.6)]"
+              className="block text-slate-300 font-semibold mb-2"
             >
               Message
             </label>
@@ -121,7 +121,7 @@ export default function Contact() {
               rows={6}
               value={formData.message}
               onChange={handleChange}
-              className="w-full px-4 py-3 bg-gray-900 text-gray-300 border-2 border-blue-500 rounded-lg focus:outline-none focus:border-blue-400 focus:shadow-[0_0_10px_rgba(96,165,250,0.5)] transition-all duration-300 resize-none"
+              className="w-full px-4 py-3 bg-[#030917]/75 text-slate-100 placeholder:text-[#4e6484] border border-[#93c5fd]/20 rounded-lg focus:outline-none focus:border-[#2563eb] focus:shadow-[0_0_0_3px_rgba(59,130,246,0.24)] transition-all duration-300 resize-none"
               placeholder="Your message..."
               required
             />
@@ -143,7 +143,7 @@ export default function Contact() {
           {/* Submit Button */}
           <button
             type="submit"
-            className="w-full px-6 py-3 bg-blue-500 text-white font-bold rounded-lg hover:bg-blue-600 hover:shadow-[0_0_20px_rgba(96,165,250,0.8)] transition-all duration-300"
+            className="w-full px-6 py-3 bg-[#2563eb] text-white font-bold rounded-lg hover:bg-[#1d4ed8] hover:shadow-[0_0_26px_rgba(59,130,246,0.4)] transition-all duration-300"
           >
             Send Message
           </button>

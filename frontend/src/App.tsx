@@ -12,7 +12,7 @@ import { navItems } from "./config";
 
 function App() {
   return (
-    <div className="w-full min-h-screen m-0 p-0 bg-gray-950">
+    <div className="w-full min-h-screen m-0 p-0 bg-[#030917]">
       <NavBar items={navItems} profileImg={profileImg} />
       <section id="home">
         <AboutMe
@@ -21,7 +21,7 @@ function App() {
         />
       </section>
       <Container
-        className="bg-gradient-to-br from-[#0a162e] via-[#16213e] to-[#223d6d]"
+        className="abyssal-main-bg"
         id="about"
       >
         <section id="skills">

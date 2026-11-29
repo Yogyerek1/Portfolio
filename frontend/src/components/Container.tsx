@@ -14,7 +14,7 @@ export default function Container({
   return (
     <section
       id={id}
-      className={`w-full min-h-screen z-30 ${backgoundColor ?? ""} border-y border-blue-700 ${className ?? ""}`}
+      className={`w-full min-h-screen z-30 ${backgoundColor ?? ""} border-y border-[#93c5fd]/10 ${className ?? ""}`}
     >
       {children}
     </section>

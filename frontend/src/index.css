@@ -3,3 +3,27 @@
 html {
   scroll-behavior: smooth;
 }
+
+.abyssal-hero-bg {
+  background:
+    radial-gradient(ellipse 78% 58% at 50% 0%, rgba(59, 130, 246, 0.22), transparent 72%),
+    radial-gradient(circle 360px at 78% 82%, rgba(14, 116, 144, 0.14), transparent 70%),
+    linear-gradient(180deg, #030917 0%, #07142b 100%);
+}
+
+.abyssal-hero-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(147, 197, 253, 0.11) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.abyssal-main-bg {
+  background:
+    radial-gradient(circle 480px at 10% 18%, rgba(14, 116, 144, 0.14), transparent 70%),
+    radial-gradient(circle 540px at 90% 48%, rgba(37, 99, 235, 0.18), transparent 72%),
+    radial-gradient(circle 440px at 40% 86%, rgba(59, 130, 246, 0.12), transparent 70%),
+    linear-gradient(165deg, #030917 0%, #061228 50%, #040d1e 100%);
+}
