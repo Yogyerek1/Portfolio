@@ -77,6 +77,12 @@ export const projects: ProjectType[] = [
         technologies: ["ASP.NET Core", "C#", "MySQL", "PostgreSQL", "Docker", "React + TypeScript", "Jenkins"]
     },
     {
+        title: "Molitio",
+        description: "A web engine that makes it easy to create websites from existing, fully customizable templates. I took part in the development as a Frontend Developer and made the core components fully customizable.",
+        siteUrl: "https://molitio.com/",
+        technologies: ["React + TypeScript", "Vite", "HTML", "Tailwind CSS"]
+    },
+    {
         title: "NexusCore",
         description: "NexusCore is an open-source e-commerce API built with .NET and PostgreSQL, designed to provide a secure, fast, and Docker-ready foundation for web stores. The project showcases a production-ready backend architecture with JWT authentication, alongside a newly started, highly customizable React + TypeScript frontend.",
         githubUrl: "https://github.com/Yogyerek1/NexusCore",
